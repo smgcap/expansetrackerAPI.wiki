@@ -1,5 +1,5 @@
 Welcome to the expansetrackerAPI wiki!
-# Expanse tracking complete module And Spliting with friends
+# Expense tracking complete module And Spliting with friends
 * **Individual Expanse Module**
 
 Expense Entry: 
