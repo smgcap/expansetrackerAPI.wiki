@@ -1,6 +1,6 @@
 Welcome to the expansetrackerAPI wiki!
 # Expense tracking complete module And Spliting with friends
-* **Individual Expanse Module**
+* **Individual Expense Module**
 
 Expense Entry: 
 1. Provide a form for the user to enter new expenses.
