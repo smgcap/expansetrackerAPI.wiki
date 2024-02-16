@@ -1,4 +1,4 @@
-Long term expanse Category.
+**Long term expanse Category.**
 
 1)Loan and emi:
 
@@ -27,7 +27,7 @@ Long term expanse Category.
 4)Education Expenses:
 
 	
-Daily expanse Main Category.
+**Daily expanse Main Category.**
 
 1)Shopping
 	
